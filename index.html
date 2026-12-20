@@ -26,7 +26,7 @@
           ><span class="logo-accent">Web</span>Studio</a
         >
         <nav class="site-nav">
-          <ul class="site-nav-list list">
+          <ul class="site-nav-list">
             <li class="site-nav-item">
               <a class="site-nav-link current" href="#features">Features</a>
             </li>
@@ -39,7 +39,7 @@
           </ul>
         </nav>
         <address class="contacts">
-          <ul class="contacts-list list">
+          <ul class="contacts-list">
             <li class="contacts-item">
               <a class="contacts-link" href="mailto:info@devstudio.com"
                 >info@devstudio.com</a
@@ -71,7 +71,7 @@
       <section class="section features" id="features">
         <div class="container">
           <h2 class="sr-only">Our Features</h2>
-          <ul class="features-list list">
+          <ul class="features-list">
             <li class="features-item">
               <div class="features-icon-wrapper">
                 <svg
@@ -147,7 +147,7 @@
       <section class="section team" id="team">
         <div class="container">
           <h2 class="section-title">Our Team</h2>
-          <ul class="team-list list">
+          <ul class="team-list">
             <li class="team-card">
               <img
                 class="team-image"
@@ -160,7 +160,7 @@
               <div class="team-card-content">
                 <h3 class="team-name">Mark Guerrero</h3>
                 <p class="team-position">Product Designer</p>
-                <ul class="team-socials list">
+                <ul class="team-socials">
                   <li class="team-socials-item">
                     <a
                       class="team-socials-link"
@@ -248,7 +248,7 @@
               <div class="team-card-content">
                 <h3 class="team-name">Tom Ford</h3>
                 <p class="team-position">Frontend Developer</p>
-                <ul class="team-socials list">
+                <ul class="team-socials">
                   <li class="team-socials-item">
                     <a
                       class="team-socials-link"
@@ -336,7 +336,7 @@
               <div class="team-card-content">
                 <h3 class="team-name">Camila Garcia</h3>
                 <p class="team-position">Marketing</p>
-                <ul class="team-socials list">
+                <ul class="team-socials">
                   <li class="team-socials-item">
                     <a
                       class="team-socials-link"
@@ -424,7 +424,7 @@
               <div class="team-card-content">
                 <h3 class="team-name">Daniel Wilson</h3>
                 <p class="team-position">UI Designer</p>
-                <ul class="team-socials list">
+                <ul class="team-socials">
                   <li class="team-socials-item">
                     <a
                       class="team-socials-link"
@@ -507,7 +507,7 @@
       <section class="section portfolio" id="portfolio">
         <div class="container">
           <h2 class="section-title">Our Portfolio</h2>
-          <ul class="portfolio-list list">
+          <ul class="portfolio-list">
             <li class="portfolio-item">
               <div class="portfolio-thumb">
                 <img
@@ -670,7 +670,7 @@
         </div>
         <div class="footer-socials">
           <p class="footer-socials-title">Social media</p>
-          <ul class="footer-socials-list list">
+          <ul class="footer-socials-list">
             <li class="footer-socials-item">
               <a
                 class="footer-socials-link"
@@ -745,9 +745,10 @@
             </li>
           </ul>
         </div>
-        <form class="subscribe-form" name="subscribe-form">
-          <label class="subscribe-label" for="subscribe-email">Subscribe</label>
-          <div class="subscribe-wrapper">
+        <div class="subscribe">
+          <p class="subscribe-title">Subscribe</p>
+          <form class="subscribe-form" name="subscribe-form">
+            <label class="sr-only" for="subscribe-email">E-mail</label>
             <input
               class="subscribe-input"
               type="email"
@@ -767,12 +768,12 @@
                 <use href="./images/icons.svg#icon-send"></use>
               </svg>
             </button>
-          </div>
-        </form>
+          </form>
+        </div>
       </div>
     </footer>
 
-    <div class="mobile-menu">
+    <div class="mobile-menu" id="mobile-menu">
       <button
         class="mobile-menu-close-btn"
         type="button"
@@ -788,7 +789,7 @@
         </svg>
       </button>
       <nav class="mobile-nav">
-        <ul class="mobile-nav-list list">
+        <ul class="mobile-nav-list">
           <li class="mobile-nav-item">
             <a class="mobile-nav-link current" href="#features">Features</a>
           </li>
@@ -802,7 +803,7 @@
       </nav>
       <div class="mobile-menu-bottom">
         <address class="mobile-contacts">
-          <ul class="mobile-contacts-list list">
+          <ul class="mobile-contacts-list">
             <li class="mobile-contacts-item">
               <a
                 class="mobile-contacts-link mobile-contacts-phone"
@@ -817,7 +818,7 @@
             </li>
           </ul>
         </address>
-        <ul class="mobile-socials list">
+        <ul class="mobile-socials">
           <li class="mobile-socials-item">
             <a
               class="mobile-socials-link"
@@ -894,7 +895,7 @@
       </div>
     </div>
 
-    <div class="backdrop">
+    <div class="backdrop" id="modal">
       <div class="modal">
         <button
           class="modal-close-btn"

@@ -49,14 +49,13 @@
   fill: #f4f4fd;
 }
 
-.subscribe-label {
-  display: block;
+.subscribe-title {
   margin-bottom: 16px;
   font-weight: 500;
   color: #fff;
 }
 
-.subscribe-wrapper {
+.subscribe-form {
   display: flex;
 }
 
@@ -125,15 +124,15 @@
   }
 
   .footer-socials-title,
-  .subscribe-label {
+  .subscribe-title {
     text-align: center;
   }
 
-  .subscribe-form {
+  .subscribe {
     width: 100%;
   }
 
-  .subscribe-wrapper {
+  .subscribe-form {
     flex-direction: column;
     align-items: center;
     gap: 16px;
@@ -149,7 +148,7 @@
     max-width: 264px;
   }
 
-  .subscribe-wrapper {
+  .subscribe-form {
     gap: 24px;
   }
 
@@ -169,7 +168,7 @@
     margin-right: 24px;
   }
 
-  .subscribe-form {
+  .subscribe {
     width: 100%;
     margin-top: 72px;
   }
@@ -185,7 +184,7 @@
     margin-right: 120px;
   }
 
-  .subscribe-form {
+  .subscribe {
     margin-left: auto;
   }
 }
